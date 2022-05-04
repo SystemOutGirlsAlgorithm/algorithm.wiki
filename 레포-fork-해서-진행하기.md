@@ -36,7 +36,7 @@
 <img width="813" alt="image" src="https://user-images.githubusercontent.com/50068946/166638541-1902ac8c-2a07-40bc-bd0a-5060ad07cde9.png">
 
 
-저희는 fork한 레포에서 `malgamlee`의 레포로 PR을 날릴 것이기 때문에 `compare across forks`를 눌러줍니다. 
+fork한 `mimseong` 레포에서 `malgamlee`의 레포로 PR을 날릴 것이기 때문에 `compare across forks`를 눌러줍니다. 
 
 
 <img width="803" alt="image" src="https://user-images.githubusercontent.com/50068946/166638721-d302d9fe-7e13-4ca3-8b02-8e56660c1c18.png">
@@ -50,11 +50,17 @@ PR이 머지되기를 기다립니다.
 
 ### 6. 변경사항 본인의 레포에 업데이트 하기
 
-이제 말감의 main은 항상 최신버젼을 유지합니다! 로컬의 main 브랜치를 업데이트 해봅시다.
+말감의 main 브렌치는 최신으로 유지되지만 `mimseong`의 main 브렌치는 직접 업데이트 해줘야 합니다. 
+
+로컬의 main 브랜치를 업데이트 해봅시다. 
+
+참고) 말감 레포를 `upstream` mimseong 레포를 `origin`이라 부르겠습니다.
 
 ![IMG_50AC93B012B7-1](https://user-images.githubusercontent.com/50068946/166639747-24deadd0-b12d-4869-8cc7-9c7c48698487.jpeg)
 
-현재 상태입니다. 말감의 main 브랜치는 최신 상태이지만 mimseong의 main 브랜치는 업데이트가 되지 않았습니다.
+현재 상태입니다. 
+
+말감의 main 브랜치는 최신 상태이지만 mimseong의 main 브랜치는 업데이트가 되지 않았습니다.
 
 ![IMG_DA821E6E58E0-1](https://user-images.githubusercontent.com/50068946/166639753-5dd55f41-5d54-454a-8faf-94f54fc29758.jpeg)
 
