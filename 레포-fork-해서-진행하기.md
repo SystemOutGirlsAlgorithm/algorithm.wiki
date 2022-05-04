@@ -96,6 +96,18 @@ git fetch upstream main
 git rebase upstream/main
 ```
 
+## 이후 업데이트가 필요한 경우
+
+remote로 연결을 한 상태라고 하면, 이후에 업데이트가 있을 시 아래 명령어를 반복하면 됩니다. 
+
+```
+git fetch upstream main // upstream(말감의) main(브랜치)를 본인 레포에 업데이트 한다
+git rebase upstream/main // 나의 main 브랜치를 upstream/main(말감의 main)으로 업데이트 한다
+```
+
+참고로 rebase는 main 브랜치에서 진행해주세요
+
+
 어렵다면 진도에게 연락 주세요
 + 잘못된 부분이 있다면 수정해주세요!
 
