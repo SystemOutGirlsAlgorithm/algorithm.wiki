@@ -2,21 +2,27 @@
 
 <img width="797" alt="image" src="https://user-images.githubusercontent.com/50068946/166637100-d63c2484-818b-456c-9331-b7eda3f79135.png">
 
-## 2. 코드 파일을 넣습니다
+`malgamlee`의 algorithm 레포지토리를 `mimseong`의 algorithm로 fork했습니다.
+
+## 2. 코드 파일을 올립니다
 
 올리는 방식은 기존 형식 그대로 날짜 폴더를 만들어서 하위에 코드를 올립니다.
 
 <img width="209" alt="Screen Shot 2022-05-04 at 4 16 35 PM" src="https://user-images.githubusercontent.com/50068946/166637299-b01c8459-77a9-4ae7-94c3-6febfd15dc7f.png">
 
 
-테스트로 기존 `2022-05-03` 폴더에 test.cpp 파일을 추가했고, 새로운 `2022-05-04` 폴더를 만들어서 test.cpp 파일을 추가했습니다. 
+연습삼아 기존에 존재하는 `2022-05-03` 폴더에 test.cpp 파일을 추가했고, 새로운 `2022-05-04` 폴더를 만들어서 test.cpp 파일을 추가했습니다. 
 
-### 3. 푸쉬합니다
+### 3. push 합니다
 
 <img width="563" alt="image" src="https://user-images.githubusercontent.com/50068946/166637812-cc5299dd-121e-42d1-ae48-67cc6ba82afc.png">
 
+하던 그대로 하시면 됩니다.
+1. 코드를 커밋한다 `git commit`
+2. 커밋을 푸쉬한다 `git push`
 
-gp == git push입니다.
+저는 약어를 사용해서 `git commit` == `gc`, `git push` == `gp`입니다. 
+
 본인 레포에 변경사항을 푸쉬합니다. (저는 mimseong이라 mimseong의 algorithm 레포에 푸쉬했습니다)
 
 ### 4. PR을 올립니다
