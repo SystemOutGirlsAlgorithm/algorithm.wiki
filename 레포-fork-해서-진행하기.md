@@ -60,11 +60,17 @@ PR이 머지되기를 기다립니다.
 
 현재 상태입니다. 
 
-말감의 main 브랜치는 최신 상태이지만 mimseong의 main 브랜치는 업데이트가 되지 않았습니다.
+말감의 main 브랜치는 최신 상태이지만 mimseong의 main 브랜치는 업데이트 되지 않았습니다.
+
+그래서 어떻게 업데이트를 하느냐...
+
+일단 알아둬야 할 점은 `mimseong` 레포는 말감 레포의 존재를 모릅니다. 
+
+`mimseong` 레포에 말감 레포를 `upstream`으로 지정해줘야 말감 레포의 정보를 들고올 수 있습니다.
 
 ![IMG_DA821E6E58E0-1](https://user-images.githubusercontent.com/50068946/166639753-5dd55f41-5d54-454a-8faf-94f54fc29758.jpeg)
 
-그래서 저희는 말감의 레포를 upstream으로 연결하고 main 브렌치를 업데이트 해야 합니다.
+이런 식으로 말이죠
 
 <img width="555" alt="image" src="https://user-images.githubusercontent.com/50068946/166640356-f6394cec-0e2b-4112-b348-d4e2d91570f5.png">
 
@@ -72,25 +78,26 @@ PR이 머지되기를 기다립니다.
 git remote add upstream https://github.com/malgamlee/algorithm.git
 ```
 
-먼저 remote로 말감 레포를 upstream으로 연결합니다. (최초 한 번만 연결하면 됩니다)
+말감 레포는 remote로 지정할 수 있습니다.
+
+git remote 명령으로 말감 레포를 upstream으로 연결합니다. (최초 한 번만 연결하면 됩니다)
 
 <img width="397" alt="Screen Shot 2022-05-04 at 4 58 17 PM" src="https://user-images.githubusercontent.com/50068946/166642631-6ac4be17-9b95-4f4a-a16d-69ae21472b57.png">
 
-다음으로 말감의 main을 로컬에 업데이트 합니다
+다음으로 말감의 main 브렌치를 로컬에 업데이트 합니다
 
 ```
 git fetch upstream main
 ```
 
-이제 마지막으로 나의 main 브랜치를 upstream의 main 브랜치로 업데이트 하면 된다. 
+이제 마지막으로 나의 main 브랜치를 upstream의 main 브랜치로 리베이스 하면 됩니다. (업데이트 했다고 생각해주세요) 
 
 ```
 git rebase upstream/main
 ```
 
-어려우면 저에게 연락 주세요...
-복잡하게 설명한 거 같아서 추후 수정 예정
-
+어렵다면 진도에게 연락 주세요
++ 잘못된 부분이 있다면 수정해주세요!
 
 
 
