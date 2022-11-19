@@ -84,17 +84,13 @@ git remote 명령으로 말감 레포를 upstream으로 연결합니다. (최초
 
 <img width="397" alt="Screen Shot 2022-05-04 at 4 58 17 PM" src="https://user-images.githubusercontent.com/50068946/166642631-6ac4be17-9b95-4f4a-a16d-69ae21472b57.png">
 
-다음으로 말감의 main 브렌치를 로컬에 업데이트 합니다
+다음으로 말감의 main 브렌치를 로컬에 업데이트 합니다.
 
 ```
-git fetch upstream main
+git pull upstream main
 ```
 
-이제 마지막으로 나의 main 브랜치를 upstream의 main 브랜치로 리베이스 하면 됩니다. (업데이트 했다고 생각해주세요) 
-
-```
-git rebase upstream/main
-```
+upstream의 main을 `mimseong`의 main에 업데이트 한다.
 
 ## 이후 업데이트가 필요한 경우
 
